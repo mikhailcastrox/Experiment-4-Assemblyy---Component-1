@@ -33,4 +33,4 @@ The given component was completed.
 IMAGE: <img width="1600" height="854" alt="castro12" src="https://github.com/user-attachments/assets/93d70fad-117c-4bbc-9740-8f9720caedfd" />
 
 
-FILE:https://drive.google.com/file/d/1vSfoa877Rt4pqHrAxRqkaWVRpDwC8AfX/view?usp=drivesdk:
+FILE:https://drive.google.com/file/d/1vSfoa877Rt4pqHrAxRqkaWVRpDwC8AfX/view?usp=drivesdk
